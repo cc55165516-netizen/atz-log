@@ -13,6 +13,4 @@ async function refresh(path, fetcher) {
 (async()=>{
   await refresh('data/events.json', require('../api/events').fetchEvents);
   await refresh('data/albums.json', require('../api/albums').albums);
-  if (process.env.YOUTUBE_API_KEY) await refresh('data/media.json', ()=>require('../api/media').youtube(process.env.YOUTUBE_API_KEY));
-  else console.log('YouTube key absent; keeping media backup');
 })();
