@@ -8,3 +8,5 @@ GitHub Actions refreshes every six hours and commits changed snapshots. Connect 
 Discography: artist search resolves ATEEZ artist ID, album Lookup queries TW/US/JP, deduplicates collection IDs, and supports on-demand track lookup and song search via /api/tracks. Release charts count returned album versions, not a complete official discography. Apple storefront availability and live responses require validation.
 
 Calendar supports date-range rendering, month/list modes, filters and date-only ICS export (inclusive multi-day range). LIVE uses Leaflet/OpenStreetMap with known city-center coordinates; unmapped cities remain in the list. ANALYTICS filters by year/type and exports CSV, counting event records rather than individual performances.
+
+V3.1: editorial typography homepage, data status summary, eight member cards with birth dates, and a persistent four-language selector for navigation and common controls. Event/album source text, some explanatory copy and dynamic status strings are not translated. Member portraits are typography placeholders until licensed images are available.
